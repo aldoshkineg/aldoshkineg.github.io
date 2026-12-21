@@ -14,8 +14,6 @@ tags:
 
 <!--more-->
 
-# Observing BGP During an RPKI Trust-Anchor Outage: A Practical Analysis
-
 ## Introduction: A Trust-Anchor Timing Mismatch
 
 On 18 November 2026, a new RIPE NCC RPKI trust-anchor certificate had a validity start of 14:25:43 UTC. It entered the publication process at 14:10:02 UTC, which made the certificate visible to relying parties before it was valid.
