@@ -4,7 +4,7 @@ title: "Golang in Brief"
 date: 2025-03-28
 lastmod: 2025-03-28
 draft: false
-description: "This article contains basic knowledge of golang"
+description: "A concise Golang cheatsheet covering syntax, types, slices, maps, goroutines, channels, context and synchronization."
 images: []
 resources:
   - name: "featured-image"

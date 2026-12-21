@@ -3,7 +3,7 @@ title: "Обо мне"
 comment: false
 date: 2025-03-18
 draft: false
-description: "Обо мне"
+description: "Евгений Алдошкин — инженер по Linux, Kubernetes и Go: опыт, образование, специализация и направления сотрудничества."
 images: ["/images/me.png"]
 ---
 

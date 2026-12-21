@@ -4,7 +4,7 @@ title: "Golang: How Linux distributes data"
 date: 2025-09-19
 lastmod: 2025-09-19
 draft: false
-description: "Linux memory allocation for Golang"
+description: "How Linux places Golang program data in memory: .rodata, .data, heap, stack, and anonymous mmap regions."
 images: []
 resources:
   - name: "featured-image"

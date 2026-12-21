@@ -3,7 +3,7 @@ title: "About me"
 comment: false
 date: 2025-03-18
 draft: false
-description: "About me"
+description: "Eugene Aldoshkin — Linux, Kubernetes and Go engineer: background, experience, focus areas and business cooperation."
 images: ["/images/me.png"]
 ---
 

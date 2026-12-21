@@ -4,7 +4,7 @@ title: "Основы Golang"
 date: 2025-03-28
 lastmod: 2025-03-28
 draft: false
-description: "Основа языка Golang"
+description: "Краткая шпаргалка по основам Golang: синтаксис, типы, срезы, карты, горутины, каналы, контекст и синхронизация."
 images: []
 resources:
   - name: "featured-image"
