@@ -4,7 +4,7 @@ comment: false
 date: 2025-03-18
 draft: false
 description: "About me"
-images: ["/me.png"]
+images: ["/images/me.png"]
 ---
 
 ![Owner](/images/me.png "Eugene Aldoshkin")
